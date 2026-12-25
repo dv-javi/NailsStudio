@@ -1,7 +1,7 @@
 /* TEAM */
 Owner: Grace
 Role: Nail Artist & Studio Owner
-Site: https://gb-nails.vercel.app
+Site: https://gb-nails.pages.dev
 Location: Lima, Peru
 
 /* SITE */

@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Replace with your production domain
-Sitemap: https://gb-nails.vercel.app/sitemap.xml
+Sitemap: https://gb-nails.pages.dev/sitemap.xml
 
 # Optional: block AI crawlers you do not want indexing training data
 # User-agent: GPTBot

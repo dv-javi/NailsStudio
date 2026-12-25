@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gb-nails.vercel.app/</loc>
+    <loc>https://gb-nails.pages.dev/</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://gb-nails.vercel.app/Disenos</loc>
+    <loc>https://gb-nails.pages.dev/Disenos</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gb-nails.vercel.app/servicios</loc>
+    <loc>https://gb-nails.pages.dev/servicios</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gb-nails.vercel.app/sobre-mi</loc>
+    <loc>https://gb-nails.pages.dev/sobre-mi</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gb-nails.vercel.app/resenas</loc>
+    <loc>https://gb-nails.pages.dev/resenas</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
